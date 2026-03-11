@@ -1,0 +1,124 @@
+[5:13, 11/3/2026] ♦️♠️TUTU♥️♣️: <!DOCTYPE html>
+<html lang="es">
+<head>
+    <style>
+        body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding: 40px; }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 150px);
+            gap: 20px;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+        .card:hover { transform: translateY(-5px); background: #eef5ff; }
+        .icon { font-size: 40px; margin-bottom: 10px; }
+        .label { font-weight: bold; color: #333; }
+        .footer-menu { grid-column: span 4; margin-top: 20px; border-top: 1px solid #ccc; padding-top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="grid-container">
+    <div class="card"><div class="icon">👤</div><div class="label">Usuarios</div></div>
+    <div class="card"><div class="icon">💰</div><div class="label">Rake</div></div>
+    <div class="card"><div class="icon">👥</div><div class="label">Clientes</div></div>
+    <div class="card"><div class="icon">🏦</div><div class="label">Saldo</div></div>
+    <div class="card"><div class="icon">🎒</div><div class="label">Vendedores</div></div>
+    <div class="card"><div class="icon">📋</div><div class="label">Historial</div></div>
+    <div class="card"><div class="icon">💹</div><div class="label">Liquidación</div></div>
+
+    <div class="footer-menu">
+        <p>🔒 Cerrar Sesión</p>
+        <p>🏠 Página Principal</p>
+    </div>
+</div>
+
+</body>
+</html>
+[5:16, 11/3/2026] ♦️♠️TUTU♥️♣️: <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Poker</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding: 40px; }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 150px);
+            gap: 20px;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+        .card:hover { transform: translateY(-5px); background: #eef5ff; }
+        .icon { font-size: 40px; margin-bottom: …
+[5:29, 11/3/2026] ♦️♠️TUTU♥️♣️: <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Usuarios - Poker Panel</title>
+    <style>
+        body { font-family: sans-serif; background: #f0f2f5; padding: 20px; }
+        .container { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #007bff; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        .btn-back { display: inline-block; margin-bottom: 20px; text-decoration: none; color: #007bff; font-weight: bold; }
+        .status-active { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="btn-back">← Volver al Panel</a>
+        <h2>Gestión de Usuarios / Jugadores</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Usuario</th>
+                    <th>Rol</th>
+                    <th>Saldo Disponible</th>
+                    <th>Rake Generado</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Jugador_Pro_01</td>
+                    <td>Cliente</td>
+                    <td>$1.250,00</td>
+                    <td>$45,00</td>
+                    <td class="status-active">Activo</td>
+                </tr>
+                <tr>
+                    <td>Cajero_Norte</td>
+                    <td>Vendedor</td>
+                    <td>$5.000,00</td>
+                    <td>$120,00</td>
+                    <td class="status-active">Activo</td>
+                </tr>
+                <tr>
+                    <td>Tiburón_Poker</td>
+                    <td>Cliente</td>
+                    <td>$320,50</td>
+                    <td>$12,00</td>
+                    <td class="status-active">Activo</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
